@@ -1,0 +1,1240 @@
+{
+  "users": [
+    {
+      "id": "7d82",
+      "fullName": "Phạm Minh Hiếu",
+      "email": "hieu123@gmail.com",
+      "password": "123456",
+      "token": "Raj71Ev9Rbvpdfaie7wI"
+    }
+  ],
+  "topics": [
+    {
+      "id": "1",
+      "name": "HTML5"
+    },
+    {
+      "id": "2",
+      "name": "CSS3"
+    },
+    {
+      "id": "3",
+      "name": "Javascript"
+    },
+    {
+      "id": "4",
+      "name": "ReactJS"
+    }
+  ],
+  "questions": [
+    {
+      "id": "1",
+      "topicId": 1,
+      "question": "HTML là viết tắt của?",
+      "answers": [
+        "Hyperlinks and Text Markup Language",
+        "Home Tool Markup Language",
+        "Hyper Text Markup Language"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "2",
+      "topicId": 1,
+      "question": "Thẻ nào dùng để hiển thị hình ảnh trong HTML?",
+      "answers": [
+        "<img>",
+        "<picture>",
+        "<image>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "3",
+      "topicId": 1,
+      "question": "Thuộc tính 'href' được sử dụng trong thẻ nào?",
+      "answers": [
+        "<a>",
+        "<p>",
+        "<h1>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "4",
+      "topicId": 1,
+      "question": "Thẻ <br> dùng để làm gì?",
+      "answers": [
+        "Xuống dòng",
+        "Tạo đường kẻ",
+        "Tạo tiêu đề"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "5",
+      "topicId": 1,
+      "question": "Thẻ nào chứa phần nội dung chính của trang web?",
+      "answers": [
+        "<body>",
+        "<main>",
+        "<head>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "6",
+      "topicId": 1,
+      "question": "Thẻ <title> nằm trong phần nào của tài liệu HTML?",
+      "answers": [
+        "<body>",
+        "<head>",
+        "<footer>"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "7",
+      "topicId": 1,
+      "question": "Thẻ <meta> dùng để?",
+      "answers": [
+        "Cung cấp thông tin meta cho trình duyệt",
+        "Hiển thị nội dung văn bản",
+        "Tạo liên kết"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "8",
+      "topicId": 1,
+      "question": "Thẻ nào để tạo danh sách không thứ tự?",
+      "answers": [
+        "<ul>",
+        "<ol>",
+        "<li>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "9",
+      "topicId": 1,
+      "question": "Thẻ nào dùng để chèn video?",
+      "answers": [
+        "<video>",
+        "<media>",
+        "<source>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "10",
+      "topicId": 1,
+      "question": "Thuộc tính 'alt' trong thẻ <img> dùng để?",
+      "answers": [
+        "Hiển thị văn bản thay thế khi ảnh không tải được",
+        "Chèn chú thích cho ảnh",
+        "Tạo đường viền cho ảnh"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "11",
+      "topicId": 1,
+      "question": "HTML5 hỗ trợ lưu trữ dữ liệu cục bộ thông qua?",
+      "answers": [
+        "LocalStorage",
+        "Cookies",
+        "FTP"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "12",
+      "topicId": 1,
+      "question": "Thuộc tính 'controls' dùng trong thẻ nào?",
+      "answers": [
+        "<audio>",
+        "<video>",
+        "Cả hai"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "13",
+      "topicId": 1,
+      "question": "Thẻ nào để nhấn mạnh đoạn văn bản?",
+      "answers": [
+        "<em>",
+        "<bold>",
+        "<strong>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "14",
+      "topicId": 1,
+      "question": "Thuộc tính 'placeholder' dùng trong phần tử nào?",
+      "answers": [
+        "<input>",
+        "<form>",
+        "<label>"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "15",
+      "topicId": 1,
+      "question": "Thẻ nào chứa thông tin về tác giả, bản quyền?",
+      "answers": [
+        "<meta>",
+        "<footer>",
+        "<aside>"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "16",
+      "topicId": 1,
+      "question": "Thẻ <section> dùng để?",
+      "answers": [
+        "Chia nội dung thành các phần riêng biệt",
+        "Tạo header",
+        "Định nghĩa danh sách"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "17",
+      "topicId": 1,
+      "question": "Thẻ <canvas> được dùng cho?",
+      "answers": [
+        "Vẽ đồ họa bằng JavaScript",
+        "Tạo khung hình ảnh",
+        "Chèn video"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "18",
+      "topicId": 1,
+      "question": "Thẻ nào để hiển thị code trong HTML?",
+      "answers": [
+        "<code>",
+        "<pre>",
+        "Cả hai"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "19",
+      "topicId": 1,
+      "question": "Thẻ <nav> dùng để?",
+      "answers": [
+        "Định nghĩa phần menu điều hướng",
+        "Tạo đoạn văn bản",
+        "Hiển thị hình ảnh"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "20",
+      "topicId": 1,
+      "question": "HTML5 ra đời năm nào?",
+      "answers": [
+        "2012",
+        "2014",
+        "2010"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "21",
+      "topicId": 1,
+      "question": "Thẻ <header> dùng để?",
+      "answers": [
+        "Định nghĩa phần đầu trang",
+        "Chèn hình ảnh",
+        "Hiển thị tiêu đề nhỏ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "22",
+      "topicId": 1,
+      "question": "Thẻ <article> mô tả?",
+      "answers": [
+        "Một bài viết độc lập",
+        "Một đoạn văn bản ngẫu nhiên",
+        "Một liên kết"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "23",
+      "topicId": 1,
+      "question": "Thẻ <iframe> dùng để?",
+      "answers": [
+        "Nhúng một trang web khác",
+        "Hiển thị ảnh",
+        "Tạo menu"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "24",
+      "topicId": 1,
+      "question": "Thuộc tính 'target=\"_blank\"' có tác dụng?",
+      "answers": [
+        "Mở liên kết trong tab mới",
+        "Tải lại trang hiện tại",
+        "Đóng tab hiện tại"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "25",
+      "topicId": 1,
+      "question": "Thẻ <input type='email'> dùng để?",
+      "answers": [
+        "Nhập địa chỉ email",
+        "Nhập số điện thoại",
+        "Nhập URL"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "26",
+      "topicId": 2,
+      "question": "CSS là viết tắt của?",
+      "answers": [
+        "Creative Style Sheets",
+        "Cascading Style Sheets",
+        "Computer Style System"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "27",
+      "topicId": 2,
+      "question": "Thuộc tính nào thay đổi màu chữ?",
+      "answers": [
+        "color",
+        "font-color",
+        "text-color"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "28",
+      "topicId": 2,
+      "question": "Thuộc tính 'background-color' dùng để?",
+      "answers": [
+        "Đổi màu nền",
+        "Đổi màu chữ",
+        "Đặt hình nền"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "29",
+      "topicId": 2,
+      "question": "Thuộc tính nào điều chỉnh kích thước chữ?",
+      "answers": [
+        "font-size",
+        "text-size",
+        "letter-size"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "30",
+      "topicId": 2,
+      "question": "CSS3 giới thiệu kiểu bố cục nào?",
+      "answers": [
+        "Flexbox",
+        "Table Layout",
+        "Inline Layout"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "31",
+      "topicId": 2,
+      "question": "Thuộc tính 'display: none' có tác dụng gì?",
+      "answers": [
+        "Ẩn phần tử khỏi giao diện",
+        "Ẩn văn bản",
+        "Ẩn hình nền"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "32",
+      "topicId": 2,
+      "question": "Cú pháp khai báo class trong CSS?",
+      "answers": [
+        ".classname",
+        "#classname",
+        "classname"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "33",
+      "topicId": 2,
+      "question": "Đơn vị 'em' trong CSS phụ thuộc vào?",
+      "answers": [
+        "Kích thước font cha",
+        "Kích thước toàn trang",
+        "Pixel tuyệt đối"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "34",
+      "topicId": 2,
+      "question": "Thuộc tính 'border-radius' dùng để?",
+      "answers": [
+        "Bo tròn góc phần tử",
+        "Tăng độ dày viền",
+        "Tạo bóng đổ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "35",
+      "topicId": 2,
+      "question": "Thuộc tính 'position: absolute' định vị phần tử theo?",
+      "answers": [
+        "Phần tử cha gần nhất có vị trí tương đối",
+        "Trang gốc",
+        "Cửa sổ trình duyệt"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "36",
+      "topicId": 2,
+      "question": "Thuộc tính 'z-index' dùng để?",
+      "answers": [
+        "Xếp chồng phần tử",
+        "Căn giữa phần tử",
+        "Đặt kích thước phần tử"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "37",
+      "topicId": 2,
+      "question": "Pseudo-class ':hover' dùng khi?",
+      "answers": [
+        "Người dùng di chuột vào phần tử",
+        "Phần tử được click",
+        "Phần tử được focus"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "38",
+      "topicId": 2,
+      "question": "CSS Grid hoạt động theo mấy chiều?",
+      "answers": [
+        "1 chiều",
+        "2 chiều",
+        "3 chiều"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "39",
+      "topicId": 2,
+      "question": "Thuộc tính 'overflow' điều khiển điều gì?",
+      "answers": [
+        "Hiển thị nội dung vượt quá khung",
+        "Kích thước chữ",
+        "Độ mờ phần tử"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "40",
+      "topicId": 2,
+      "question": "CSS3 hỗ trợ hiệu ứng gì?",
+      "answers": [
+        "Transition",
+        "Animation",
+        "Cả hai"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "41",
+      "topicId": 2,
+      "question": "Thuộc tính 'opacity' thay đổi gì?",
+      "answers": [
+        "Độ trong suốt",
+        "Kích thước",
+        "Màu nền"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "42",
+      "topicId": 2,
+      "question": "Cú pháp chọn phần tử có id trong CSS?",
+      "answers": [
+        "#idname",
+        ".idname",
+        "idname"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "43",
+      "topicId": 2,
+      "question": "Thuộc tính 'text-align' điều chỉnh?",
+      "answers": [
+        "Căn lề văn bản",
+        "Kích thước văn bản",
+        "Độ cao dòng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "44",
+      "topicId": 2,
+      "question": "Thuộc tính 'cursor: pointer' dùng để?",
+      "answers": [
+        "Hiển thị con trỏ dạng tay khi hover",
+        "Ẩn con trỏ chuột",
+        "Thay đổi màu nền"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "45",
+      "topicId": 2,
+      "question": "CSS cho phép nhập font bên ngoài bằng?",
+      "answers": [
+        "@font-face",
+        "@import",
+        "@style"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "46",
+      "topicId": 2,
+      "question": "Thuộc tính 'max-width' dùng để?",
+      "answers": [
+        "Giới hạn chiều rộng tối đa",
+        "Giới hạn chiều cao tối đa",
+        "Giới hạn kích thước chữ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "47",
+      "topicId": 2,
+      "question": "Thuộc tính 'box-shadow' tạo gì?",
+      "answers": [
+        "Bóng cho phần tử",
+        "Đường viền",
+        "Hiệu ứng mờ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "48",
+      "topicId": 2,
+      "question": "CSS hỗ trợ biến bằng cú pháp?",
+      "answers": [
+        "--variable-name",
+        "$variable",
+        "@variable"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "49",
+      "topicId": 2,
+      "question": "Thuộc tính 'flex-direction' điều khiển?",
+      "answers": [
+        "Hướng sắp xếp các item trong Flexbox",
+        "Căn lề phần tử",
+        "Màu chữ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "50",
+      "topicId": 2,
+      "question": "Thuộc tính 'align-items' hoạt động trong?",
+      "answers": [
+        "Flexbox",
+        "Grid",
+        "Cả hai"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "51",
+      "topicId": 3,
+      "question": "JavaScript là ngôn ngữ kiểu gì?",
+      "answers": [
+        "Dynamic",
+        "Static",
+        "Hybrid"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "52",
+      "topicId": 3,
+      "question": "Hàm nào in ra console?",
+      "answers": [
+        "console.log()",
+        "log()",
+        "print()"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "53",
+      "topicId": 3,
+      "question": "Toán tử '===' dùng để?",
+      "answers": [
+        "So sánh giá trị và kiểu dữ liệu",
+        "So sánh chỉ giá trị",
+        "So sánh chuỗi"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "54",
+      "topicId": 3,
+      "question": "Kiểu dữ liệu của 'null' là gì?",
+      "answers": [
+        "object",
+        "null",
+        "undefined"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "55",
+      "topicId": 3,
+      "question": "Từ khóa nào khai báo biến không thể thay đổi?",
+      "answers": [
+        "let",
+        "const",
+        "var"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "56",
+      "topicId": 3,
+      "question": "JSON là viết tắt của?",
+      "answers": [
+        "JavaScript Object Notation",
+        "Java Syntax Object Notation",
+        "Java Source Online Network"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "57",
+      "topicId": 3,
+      "question": "Hàm nào chuyển chuỗi thành số?",
+      "answers": [
+        "parseInt()",
+        "Number()",
+        "Cả hai"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "58",
+      "topicId": 3,
+      "question": "Hàm nào dùng để duyệt mảng?",
+      "answers": [
+        "forEach()",
+        "loop()",
+        "mapAll()"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "59",
+      "topicId": 3,
+      "question": "Arrow function được giới thiệu trong phiên bản nào?",
+      "answers": [
+        "ES5",
+        "ES6",
+        "ES7"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "60",
+      "topicId": 3,
+      "question": "Toán tử 'typeof []' trả về?",
+      "answers": [
+        "array",
+        "object",
+        "list"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "61",
+      "topicId": 3,
+      "question": "Phương thức 'push()' làm gì?",
+      "answers": [
+        "Thêm phần tử vào cuối mảng",
+        "Xóa phần tử đầu mảng",
+        "Chèn phần tử đầu mảng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "62",
+      "topicId": 3,
+      "question": "Hàm 'setTimeout()' dùng để?",
+      "answers": [
+        "Thực thi hàm sau khoảng thời gian",
+        "Lặp lại hàm liên tục",
+        "Dừng hàm đang chạy"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "63",
+      "topicId": 3,
+      "question": "Hàm nào chuyển mảng thành chuỗi?",
+      "answers": [
+        "join()",
+        "concat()",
+        "merge()"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "64",
+      "topicId": 3,
+      "question": "Phương thức 'filter()' trả về?",
+      "answers": [
+        "Mảng mới chứa các phần tử thỏa điều kiện",
+        "Một phần tử duy nhất",
+        "Giá trị boolean"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "65",
+      "topicId": 3,
+      "question": "Biến khai báo bằng 'let' có phạm vi?",
+      "answers": [
+        "Block scope",
+        "Function scope",
+        "Global scope"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "66",
+      "topicId": 3,
+      "question": "Phương thức 'map()' dùng để?",
+      "answers": [
+        "Tạo mảng mới từ mảng ban đầu",
+        "Lọc phần tử",
+        "Thêm phần tử"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "67",
+      "topicId": 3,
+      "question": "Toán tử '??' là gì?",
+      "answers": [
+        "Nullish coalescing",
+        "Optional chaining",
+        "Ternary"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "68",
+      "topicId": 3,
+      "question": "Phương thức 'includes()' kiểm tra gì?",
+      "answers": [
+        "Phần tử có tồn tại trong mảng không",
+        "Chiều dài mảng",
+        "Kiểu dữ liệu"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "69",
+      "topicId": 3,
+      "question": "Hàm nào chuyển JSON string thành object?",
+      "answers": [
+        "JSON.parse()",
+        "JSON.stringify()",
+        "Object.fromJSON()"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "70",
+      "topicId": 3,
+      "question": "Phương thức 'reduce()' dùng để?",
+      "answers": [
+        "Tính toán giá trị tổng hợp từ mảng",
+        "Giảm kích thước mảng",
+        "Lọc dữ liệu"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "71",
+      "topicId": 3,
+      "question": "Async/Await được giới thiệu trong ES nào?",
+      "answers": [
+        "ES6",
+        "ES7",
+        "ES8"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "72",
+      "topicId": 3,
+      "question": "Promise có mấy trạng thái?",
+      "answers": [
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "73",
+      "topicId": 3,
+      "question": "Từ khóa 'this' trong hàm bình thường tham chiếu tới?",
+      "answers": [
+        "Đối tượng gọi hàm",
+        "Toàn cục",
+        "undefined"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "74",
+      "topicId": 3,
+      "question": "Toán tử '?.' là gì?",
+      "answers": [
+        "Optional chaining",
+        "Nullish coalescing",
+        "Spread operator"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "75",
+      "topicId": 3,
+      "question": "Hàm 'Math.random()' trả về giá trị trong khoảng?",
+      "answers": [
+        "0–1",
+        "1–10",
+        "0–100"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "76",
+      "topicId": 4,
+      "question": "React được phát triển bởi ai?",
+      "answers": [
+        "Google",
+        "Facebook",
+        "Microsoft"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "77",
+      "topicId": 4,
+      "question": "React sử dụng cú pháp nào để viết UI?",
+      "answers": [
+        "JSX",
+        "HTML",
+        "XML"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "78",
+      "topicId": 4,
+      "question": "Hook nào dùng để khai báo state?",
+      "answers": [
+        "useState",
+        "useEffect",
+        "useMemo"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "79",
+      "topicId": 4,
+      "question": "Hook nào chạy khi component render xong?",
+      "answers": [
+        "useState",
+        "useEffect",
+        "useContext"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "80",
+      "topicId": 4,
+      "question": "React DOM quản lý điều gì?",
+      "answers": [
+        "Cập nhật giao diện hiệu quả hơn",
+        "Tăng tốc server",
+        "Tạo API"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "81",
+      "topicId": 4,
+      "question": "Mỗi component trong React phải trả về?",
+      "answers": [
+        "Một JSX element",
+        "Một chuỗi",
+        "Một số"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "82",
+      "topicId": 4,
+      "question": "Props trong React là gì?",
+      "answers": [
+        "Thuộc tính truyền từ cha sang con",
+        "State của component",
+        "Biến cục bộ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "83",
+      "topicId": 4,
+      "question": "React sử dụng cơ chế gì để tối ưu cập nhật UI?",
+      "answers": [
+        "Virtual DOM",
+        "Shadow DOM",
+        "Native DOM"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "84",
+      "topicId": 4,
+      "question": "State được thay đổi bằng cách nào?",
+      "answers": [
+        "Gọi hàm setState",
+        "Gán trực tiếp",
+        "Reload trang"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "85",
+      "topicId": 4,
+      "question": "React component có mấy loại chính?",
+      "answers": [
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "86",
+      "topicId": 4,
+      "question": "useEffect có thể thay thế cho?",
+      "answers": [
+        "Lifecycle methods",
+        "useState",
+        "Redux"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "87",
+      "topicId": 4,
+      "question": "Props là kiểu dữ liệu?",
+      "answers": [
+        "Read-only",
+        "Mutable",
+        "Writable"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "88",
+      "topicId": 4,
+      "question": "React hỗ trợ routing thông qua?",
+      "answers": [
+        "react-router-dom",
+        "react-navigation",
+        "react-path"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "89",
+      "topicId": 4,
+      "question": "Hook nào giúp truy cập context?",
+      "answers": [
+        "useContext",
+        "useReducer",
+        "useMemo"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "90",
+      "topicId": 4,
+      "question": "ReactJS là gì?",
+      "answers": [
+        "Thư viện JavaScript cho UI",
+        "Framework backend",
+        "Trình biên dịch JS"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "91",
+      "topicId": 4,
+      "question": "React hoạt động theo cơ chế?",
+      "answers": [
+        "One-way data flow",
+        "Two-way binding",
+        "No binding"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "92",
+      "topicId": 4,
+      "question": "Hook nào dùng để tối ưu tính toán?",
+      "answers": [
+        "useMemo",
+        "useState",
+        "useEffect"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "93",
+      "topicId": 4,
+      "question": "Redux dùng để?",
+      "answers": [
+        "Quản lý state tập trung",
+        "Xử lý hiệu ứng",
+        "Quản lý route"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "94",
+      "topicId": 4,
+      "question": "React sử dụng gì để render danh sách?",
+      "answers": [
+        "Array.map()",
+        "forEach()",
+        "loop()"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "95",
+      "topicId": 4,
+      "question": "Component có thể lồng nhau không?",
+      "answers": [
+        "Có",
+        "Không",
+        "Tùy trình duyệt"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "96",
+      "topicId": 4,
+      "question": "useRef thường được dùng để?",
+      "answers": [
+        "Truy cập DOM element trực tiếp",
+        "Tạo state mới",
+        "Theo dõi route"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "97",
+      "topicId": 4,
+      "question": "React Hook Rules yêu cầu?",
+      "answers": [
+        "Chỉ gọi Hook ở cấp cao nhất",
+        "Có thể gọi trong điều kiện",
+        "Có thể gọi trong vòng lặp"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "98",
+      "topicId": 4,
+      "question": "React Fragment được dùng để?",
+      "answers": [
+        "Nhóm nhiều phần tử mà không tạo thêm DOM",
+        "Tạo hiệu ứng chuyển cảnh",
+        "Tăng hiệu năng mạng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "99",
+      "topicId": 4,
+      "question": "Hook nào dùng để quản lý reducer state?",
+      "answers": [
+        "useReducer",
+        "useState",
+        "useMemo"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "100",
+      "topicId": 4,
+      "question": "Công cụ nào để khởi tạo dự án React nhanh nhất?",
+      "answers": [
+        "create-react-app",
+        "vite",
+        "webpack"
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "answers": [
+    {
+      "id": "3e68",
+      "userId": 7,
+      "topicId": 1,
+      "answers": [
+        {
+          "questionId": 1,
+          "answer": 2
+        },
+        {
+          "questionId": 2,
+          "answer": 0
+        },
+        {
+          "questionId": 3,
+          "answer": 0
+        },
+        {
+          "questionId": 4,
+          "answer": 0
+        },
+        {
+          "questionId": 5,
+          "answer": 0
+        },
+        {
+          "questionId": 6,
+          "answer": 1
+        },
+        {
+          "questionId": 7,
+          "answer": 0
+        },
+        {
+          "questionId": 8,
+          "answer": 0
+        },
+        {
+          "questionId": 9,
+          "answer": 0
+        },
+        {
+          "questionId": 10,
+          "answer": 0
+        },
+        {
+          "questionId": 11,
+          "answer": 2
+        },
+        {
+          "questionId": 12,
+          "answer": 2
+        },
+        {
+          "questionId": 13,
+          "answer": 2
+        },
+        {
+          "questionId": 14,
+          "answer": 0
+        },
+        {
+          "questionId": 15,
+          "answer": 1
+        },
+        {
+          "questionId": 16,
+          "answer": 0
+        },
+        {
+          "questionId": 17,
+          "answer": 0
+        },
+        {
+          "questionId": 18,
+          "answer": 1
+        },
+        {
+          "questionId": 19,
+          "answer": 0
+        },
+        {
+          "questionId": 20,
+          "answer": 2
+        },
+        {
+          "questionId": 21,
+          "answer": 0
+        },
+        {
+          "questionId": 22,
+          "answer": 0
+        },
+        {
+          "questionId": 23,
+          "answer": 0
+        },
+        {
+          "questionId": 24,
+          "answer": 0
+        },
+        {
+          "questionId": 25,
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
